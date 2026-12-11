@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071426">
+<title>RICHY SERVICES — Services numériques</title>
+<style>
+:root{
+  --bg:#071426;
+  --panel:#10223a;
+  --green:#25d995;
+  --white:#fff;
+  --muted:#b6c4d5;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:var(--bg);
+  color:var(--white);
+  line-height:1.6;
+}
+header{
+  padding:45px 20px;
+  text-align:center;
+  background:linear-gradient(140deg,#102b43,#071426);
+}
+.logo{font-size:30px;font-weight:900;color:var(--green)}
+header p{color:var(--muted)}
+nav{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+  padding:15px;
+  background:#0b1c30;
+  position:sticky;
+  top:0;
+}
+nav a{
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  font-size:14px;
+}
+.container{max-width:1050px;margin:auto;padding:25px 16px}
+h2{color:var(--green);margin-top:35px}
+.intro{
+  background:var(--panel);
+  padding:25px;
+  border-radius:15px;
+  text-align:center;
+}
+.catalogue{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:15px;
+}
+.service{
+  background:var(--panel);
+  padding:18px;
+  border-radius:12px;
+  border:1px solid #203b58;
+}
+.service h3{margin:0 0 8px}
+.price{color:var(--green);font-weight:bold;font-size:19px}
+.euro{color:var(--muted);font-size:13px}
+.pack{
+  background:#123a36;
+  padding:20px;
+  border-radius:12px;
+  margin:12px 0;
+}
+.btn{
+  display:inline-block;
+  background:var(--green);
+  color:#062018;
+  padding:13px 20px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:bold;
+  margin:5px;
+}
+.contact{
+  background:var(--panel);
+  padding:25px;
+  border-radius:15px;
+}
+footer{
+  text-align:center;
+  padding:25px;
+  color:var(--muted);
+  background:#04101e;
+  margin-top:35px;
+}
+small{color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">RICHY SERVICES</div>
+  <h1>Vos idées, notre expertise.</h1>
+  <p>Des services numériques accessibles à tous en Afrique francophone.</p>
+  <a class="btn" href="#contact">Commander maintenant</a>
+</header>
+
+<nav>
+  <a href="#accueil">Accueil</a>
+  <a href="#documents">Documents</a>
+  <a href="#design">Design graphique</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main class="container" id="accueil">
+
+<section class="intro">
+  <h2>Bienvenue chez RICHY SERVICES</h2>
+  <p>Nous vous accompagnons dans la création de documents professionnels et de supports graphiques pour vos projets personnels et professionnels.</p>
+  <p><strong>Des prix simples, accessibles et transparents.</strong></p>
+  <small>Tarifs en FCFA — conversion indicative : 1 € ≈ 656 FCFA.</small>
+</section>
+
+<section id="documents">
+<h2>1. Documents professionnels</h2>
+<div class="catalogue">
+
+<div class="service">
+<h3>CV professionnel</h3>
+<p>Un CV clair et bien présenté pour valoriser votre profil.</p>
+<div class="price">1 000 FCFA</div>
+<div class="euro">≈ 1,52 €</div>
+</div>
+
+<div class="service">
+<h3>Lettre de motivation</h3>
+<p>Une lettre adaptée à votre candidature.</p>
+<div class="price">1 000 FCFA</div>
+<div class="euro">≈ 1,52 €</div>
+</div>
+
+<div class="service">
+<h3>Pack CV + lettre</h3>
+<p>Votre CV professionnel et votre lettre de motivation.</p>
+<div class="price">1 500 FCFA</div>
+<div class="euro">≈ 2,29 €</div>
+</div>
+
+<div class="service">
+<h3>Photo d'identité numérique</h3>
+<p>Préparation d'une photo au format numérique adapté à votre besoin.</p>
+<div class="price">1 500 FCFA</div>
+<div class="euro">≈ 2,29 €</div>
+</div>
+
+<div class="service">
+<h3>Saisie de document</h3>
+<p>Transcription et mise au propre de vos documents.</p>
+<div class="price">250 FCFA / page</div>
+<div class="euro">≈ 0,38 € / page</div>
+</div>
+
+<div class="service">
+<h3>Correction de texte</h3>
+<p>Correction des fautes et amélioration de la présentation.</p>
+<div class="price">250 FCFA / page</div>
+<div class="euro">≈ 0,38 € / page</div>
+</div>
+
+<div class="service">
+<h3>Mise en page de rapport</h3>
+<p>Organisation et présentation professionnelle de votre rapport.</p>
+<div class="price">1 500 FCFA</div>
+<div class="euro">≈ 2,29 €</div>
+</div>
+
+<div class="service">
+<h3>Facture ou devis</h3>
+<p>Création d'un modèle clair pour votre activité.</p>
+<div class="price">500 FCFA</div>
+<div class="euro">≈ 0,76 €</div>
+</div>
+
+<div class="service">
+<h3>Formulaire professionnel</h3>
+<p>Création d'un formulaire simple et organisé.</p>
+<div class="price">1 000 FCFA</div>
+<div class="euro">≈ 1,52 €</div>
+</div>
+
+</div>
+</section>
+
+<section id="design">
+<h2>2. Design graphique</h2>
+<div class="catalogue">
+
+<div class="service">
+<h3>Logo simple</h3>
+<p>Une identité visuelle simple pour votre activité.</p>
+<div class="price">2 000 FCFA</div>
+<div class="euro">≈ 3,05 €</div>
+</div>
+
+<div class="service">
+<h3>Carte de visite</h3>
+<p>Une carte professionnelle avec vos coordonnées.</p>
+<div class="price">1 000 FCFA</div>
+<div class="euro">≈ 1,52 €</div>
+</div>
+
+<div class="service">
+<h3>Affiche publicitaire</h3>
+<p>Une affiche pour présenter vos produits ou services.</p>
+<div class="price">1 500 FCFA</div>
+<div class="euro">≈ 2,29 €</div>
+</div>
+
+<div class="service">
+<h3>Flyer</h3>
+<p>Un support promotionnel pour votre communication.</p>
+<div class="price">2 000 FCFA</div>
+<div class="euro">≈ 3,05 €</div>
+</div>
+
+<div class="service">
+<h3>Bannière</h3>
+<p>Un visuel pour vos pages et réseaux sociaux.</p>
+<div class="price">1 000 FCFA</div>
+<div class="euro">≈ 1,52 €</div>
+</div>
+
+<div class="service">
+<h3>Menu de restaurant</h3>
+<p>Présentation graphique de vos plats et tarifs.</p>
+<div class="price">1 500 FCFA</div>
+<div class="euro">≈ 2,29 €</div>
+</div>
+
+<div class="service">
+<h3>Invitation numérique</h3>
+<p>Une invitation personnalisée pour vos événements.</p>
+<div class="price">1 000 FCFA</div>
+<div class="euro">≈ 1,52 €</div>
+</div>
+
+<div class="service">
+<h3>Catalogue graphique</h3>
+<p>Présentation visuelle de vos produits et services.</p>
+<div class="price">3 000 FCFA</div>
+<div class="euro">≈ 4,57 €</div>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Comment commander ?</h2>
+<div class="intro">
+<p>1. Choisissez votre prestation.</p>
+<p>2. Contactez-nous sur WhatsApp.</p>
+<p>3. Recevez la confirmation du prix et du délai.</p>
+<p>4. Votre commande est réalisée après validation.</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Nous contacter</h2>
+<div class="contact">
+<p><strong>WhatsApp principal :</strong><br>+229 01 66 97 74 02</p>
+<a class="btn" href="https://wa.me/2290166977402">Commander sur WhatsApp</a>
+
+<p><strong>WhatsApp secondaire :</strong><br>+229 01 47 14 99 49</p>
+<a class="btn" href="https://wa.me/2290147149949">Contacter le second numéro</a>
+
+<p><strong>Appels téléphoniques :</strong><br>+229 01 55 16 92 69</p>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 RICHY SERVICES — Tous droits réservés.</p>
+<p>Vos idées, notre expertise.</p>
+</footer>
+
+</body>
+</html>
